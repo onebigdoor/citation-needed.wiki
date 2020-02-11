@@ -24,3 +24,6 @@ When I first learned about James Brown and the whole _funk on the one_ thing, I 
 alt="head" width="240" height="180" border="10" /></a>
 
 Like all the masters, Prince was a student of the masters before him.  He was great at distilling the essence of a funk groove and putting together minimal arrangements, often backed by programmed drum machines, that still jammed.  He claimed he never programmed a hi-hat and always played them in.  It's probably true.  My drum machines don't sound like his.  _Head_.  One word, one syllable, on the one.  It's so minimal, there's not much more to say about it.  As for the subject matter...he's alluding to something, but I'm afraid he's being too subtle for me.
+
+-Tyler 
+2020_02_10
