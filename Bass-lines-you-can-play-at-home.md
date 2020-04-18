@@ -23,3 +23,5 @@ alt="thank you" width="240" height="180" border="10" /></a>
 you know, that song in which they say "We want the funk" over and over, but didn't feel compelled to put that in the title?
 
 Bootsy Collins, a rhinestone rock star of a doll, baby bobba.  The bass line in the verse is crazy.  It's not insurmountable, but I'm only talking about the bass line in the chorus here.  It's three notes, and it's awesome.  It's a great example of "play the root note on the 1 and make it huge...then do other stuff".  I think beginners can play this bass line as only 8th notes and still get into the funk feel of it.  More technical bass players can add the 16th pickups and little fills Bootsy is doing to really funk it out.  The song's in E, and there's a big open low E in there, but it's not obnoxious in a slap-bass-in-a-music-store way.  [Here's a decent walkthrough of the line.](https://www.youtube.com/watch?time_continue=129&v=Mnq9_zMAmvo&feature=emb_logo)
+
+- Tyler 2020_04_17
